@@ -1,0 +1,351 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+    <title>Острые углы СПП — теория, практика, тесты</title>
+
+    <!-- стили -->
+    <link rel="stylesheet" href="style2.css">
+
+    <!-- AOS для анимаций -->
+    <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
+</head>
+<body>
+
+    <!-- ========== HERO (Оригинальный блок + сохранённый контент) ========== -->
+    <div class="hero">
+        <div class="shape shape1"></div>
+        <div class="shape shape2"></div>
+        <div class="shape shape3"></div>
+        
+        <div class="hero-content" data-aos="fade-down">
+            <h1>ОСТРЫЕ УГЛЫ СПП</h1>
+            <p>Сложноподчинённые предложения без страха и сомнений</p>
+            <button class="scroll-btn" id="start-learning">Начать обучение</button>
+        </div>
+    </div>
+
+    <!-- ========== КОНТЕНТ (сохраняем всё, расширяем материал) ========== -->
+    <div class="section" id="content" data-aos="fade-up">
+        <div class="content-wrapper">
+            <h2>Что такое СПП?</h2>
+            <div class="rule-card">
+                <h3>📚 Определение</h3>
+                <p><strong>Сложноподчинённое предложение (СПП)</strong> — это предложение, состоящее из главной и одной или нескольких придаточных частей, которые связаны подчинительными союзами или союзными словами.</p>
+                <div class="example">
+                    "Я знаю, <strong>что ты придёшь</strong>." — главная часть + придаточная изъяснительная
+                </div>
+            </div>
+
+            <h2 style="margin-top: 2.5rem;" data-aos="fade-up">Основные правила</h2>
+            
+            <div class="rule-card" data-aos="fade-up" data-aos-delay="50">
+                <h3>1. Запятая перед союзом</h3>
+                <p>Запятая ставится между главной и придаточной частями перед подчинительным союзом или союзным словом.</p>
+                <div class="example">"Я вернусь<strong>,</strong> когда закончится дождь."</div>
+            </div>
+
+            <div class="rule-card" data-aos="fade-up" data-aos-delay="100">
+                <h3>2. Запятые при однородных придаточных</h3>
+                <p>Однородные придаточные части разделяются запятыми, как и однородные члены предложения.</p>
+                <div class="example">"Я не знаю<strong>,</strong> где он<strong>,</strong> что с ним случилось<strong>,</strong> когда он вернётся."</div>
+            </div>
+
+            <div class="rule-card" data-aos="fade-up" data-aos-delay="150">
+                <h3>3. Запятая при составных союзах</h3>
+                <p>При составных союзах (потому что, так как, с тех пор как) запятая обычно ставится перед союзом целиком, но может разделять его части при логическом ударении.</p>
+                <div class="example">
+                    "Он опоздал<strong>,</strong> потому что проспал."<br>
+                    "Он опоздал потому<strong>,</strong> что проспал" (с логическим ударением на "потому").
+                </div>
+            </div>
+
+            <h2 style="margin-top: 3rem;" data-aos="fade-up">Частые ошибки</h2>
+            
+            <div class="error-card" data-aos="fade-up">
+                <h3>❌ Ошибка 1: Лишние запятые</h3>
+                <p><span class="incorrect">Он сказал, что, придёт завтра.</span></p>
+                <p><span class="correct">✓ Он сказал, что придёт завтра.</span></p>
+                <p><em>Запятая не ставится после союза "что".</em></p>
+            </div>
+
+            <div class="error-card" data-aos="fade-up">
+                <h3>❌ Ошибка 2: Отсутствие запятой</h3>
+                <p><span class="incorrect">Я знаю где он живёт.</span></p>
+                <p><span class="correct">✓ Я знаю, где он живёт.</span></p>
+                <p><em>Перед союзным словом "где" нужна запятая.</em></p>
+            </div>
+
+            <div class="error-card" data-aos="fade-up">
+                <h3>❌ Ошибка 3: Неправильная пунктуация при составных союзах</h3>
+                <p><span class="incorrect">Он не пришёл, потому, что заболел.</span></p>
+                <p><span class="correct">✓ Он не пришёл, потому что заболел.</span></p>
+                <p><em>Составной союз не разделяется запятой (кроме случаев с логическим ударением).</em></p>
+            </div>
+
+            <h2 style="margin-top: 3rem;" data-aos="fade-up">Таблица союзов и союзных слов</h2>
+            <div class="table-wrap" data-aos="fade-up">
+            <table>
+                <thead>
+                    <tr>
+                        <th>Тип придаточного</th>
+                        <th>Союзы и союзные слова</th>
+                        <th>Пример</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td><strong>Изъяснительные</strong></td>
+                        <td>что, чтобы, будто, как</td>
+                        <td>Я знаю, что ты прав.</td>
+                    </tr>
+                    <tr>
+                        <td><strong>Определительные</strong></td>
+                        <td>который, какой, чей, где</td>
+                        <td>Книга, которую я читаю, интересна.</td>
+                    </tr>
+                    <tr>
+                        <td><strong>Времени</strong></td>
+                        <td>когда, пока, едва, как только</td>
+                        <td>Позвони, когда приедешь.</td>
+                    </tr>
+                    <tr>
+                        <td><strong>Места</strong></td>
+                        <td>где, куда, откуда</td>
+                        <td>Я пошёл туда, куда указал друг.</td>
+                    </tr>
+                    <tr>
+                        <td><strong>Причины</strong></td>
+                        <td>потому что, так как, оттого что</td>
+                        <td>Я остался, потому что шёл дождь.</td>
+                    </tr>
+                    <tr>
+                        <td><strong>Условия</strong></td>
+                        <td>если, если бы, раз</td>
+                        <td>Если будет время, приду.</td>
+                    </tr>
+                </tbody>
+            </table>
+            </div>
+
+            <h2 style="margin-top: 3rem;" data-aos="fade-up">Дополнительные тонкости и продвинутые случаи</h2>
+
+            <div class="rule-card" data-aos="fade-up">
+                <h3>🔸 Придаточные в середине главной</h3>
+                <p>Если придаточная часть вставлена в середину главной, она выделяется запятыми с двух сторон: <em>Главная, придаточная, продолжение главной.</em></p>
+                <div class="example">"Мой друг, который живёт рядом, поможет нам."</div>
+            </div>
+
+            <div class="rule-card" data-aos="fade-up">
+                <h3>🔸 Придаточные, связанные союзными словами с относительным смыслом</h3>
+                <p>Относительные слова (который, где, как) связывают придаточные определительные с существительным в главной части. В ряде случаев придаточная не отделяется запятыми, если она ограничивает значение существительного (ограничительное/пояснительное отличие).</p>
+                <div class="example">"Люди которые работают много, устали." (некорректно — здесь нужна запятая, если придаточная пояснительная). Правильно: "Люди, которые работают много, устали." / "Те люди которые работали, ушли." — контекст важен.</div>
+            </div>
+
+            <h2 style="margin-top: 3rem;" data-aos="fade-up">Примеры из литературы и разбор</h2>
+
+            <div class="rule-card" data-aos="fade-up">
+                <h3>📖 Пушкин</h3>
+                <p>"Я помню чудное мгновенье: передо мной явилась ты, <strong>как мимолётное виденье</strong>." — придаточная часть уточняет образ.</p>
+            </div>
+
+            <div class="rule-card" data-aos="fade-up">
+                <h3>📖 Л.Н. Толстой</h3>
+                <p>"Все счастливые семьи похожи друг на друга, <strong>каждая несчастливая семья несчастлива по-своему</strong>." — придаточное противопоставляет и уточняет мысль.</p>
+            </div>
+
+            <div class="diagram-container" data-aos="fade-up">
+                <div style="text-align:center;">
+                    <div class="diagram-box main-box">ГЛАВНАЯ ЧАСТЬ</div>
+                    <div class="arrow">⬇</div>
+                    <div class="diagram-box conj-box">СОЮЗ / СОЮЗНОЕ СЛОВО</div>
+                    <div class="arrow">⬇</div>
+                    <div class="diagram-box sub-box">ПРИДАТОЧНАЯ ЧАСТЬ</div>
+                </div>
+            </div>
+
+            <button class="test-btn" id="start-test">ПРОВЕРЬ СЕБЯ! 🚀</button>
+
+            <!-- расширенный материал: упражнения и советы -->
+            <h2 style="margin-top: 3rem;" data-aos="fade-up">Упражнения и советы</h2>
+            <div class="rule-card" data-aos="fade-up">
+                <h3>Практические приёмы</h3>
+                <ul>
+                    <li>Сначала найдите союз/союзное слово — это ключ к границе придаточной.</li>
+                    <li>Попробуйте заменить придаточную на «это то, что...»: если предложение всё ещё осмысленно — проверьте пунктуацию.</li>
+                    <li>Разбирайте тексты: выделяйте главную и все придаточные, подписывайте тип придаточного.</li>
+                </ul>
+            </div>
+
+            <div class="rule-card" data-aos="fade-up">
+                <h3>Сложные задания для продвинутых</h3>
+                <p>Разберите предложения и расставьте запятые: найдите составные союзы, логические ударения, однородные придаточные. Попробуйте объяснить свой выбор.</p>
+            </div>
+
+        </div>
+    </div>
+
+    <!-- ========== ТЕСТОВАЯ СЕКЦИЯ (расширенная) ========== -->
+    <div class="test-section" id="test-section" aria-hidden="true">
+        <div class="content-wrapper">
+
+            <h2>Тест: проверь свои знания по СПП</h2>
+            <p class="muted">Три блока: 1) Теория — ответы (6 вопросов), 2) Практика — выбор (8 вопросов), 3) Исправление текста (3 задания). Всего 17 баллов.</p>
+
+            <!-- Блок 1: ответы на вопросы (короткие устные/письменные) -->
+            <div id="test1" class="test-part">
+                <h3>Задание 1 — Ответь на вопросы (6) 📝</h3>
+
+                <div class="question">
+                    <h4>1. Почему между главной и придаточной ставится запятая?</h4>
+                    <textarea class="free-answer" data-q="1" placeholder="Короткий ответ..."></textarea>
+                </div>
+
+                <div class="question">
+                    <h4>2. Чем отличается придаточная изъяснительная от определительной?</h4>
+                    <textarea class="free-answer" data-q="2" placeholder="Короткий ответ..."></textarea>
+                </div>
+
+                <div class="question">
+                    <h4>3. В каких случаях составной союз может разделяться запятой?</h4>
+                    <textarea class="free-answer" data-q="3" placeholder="Короткий ответ..."></textarea>
+                </div>
+
+                <div class="question">
+                    <h4>4. Что такое однородные придаточные? Приведи пример.</h4>
+                    <textarea class="free-answer" data-q="4" placeholder="Короткий ответ..."></textarea>
+                </div>
+
+                <div class="question">
+                    <h4>5. Как отличить придаточную определительную от обособленного определения?</h4>
+                    <textarea class="free-answer" data-q="5" placeholder="Короткий ответ..."></textarea>
+                </div>
+
+                <div class="question">
+                    <h4>6. Какой тест вы бы провели, чтобы проверить, правильно ли стоит запятая перед "где"?</h4>
+                    <textarea class="free-answer" data-q="6" placeholder="Короткий ответ..."></textarea>
+                </div>
+
+                <button class="submit-btn" id="check-test1">Отправить ответы (блок 1)</button>
+                <div id="feedback1" class="block-feedback"></div>
+            </div>
+
+            <!-- Блок 2: выбор правильного варианта (8 вопросов) -->
+            <div id="test2" class="test-part hidden">
+                <h3>Задание 2 — Выберите правильный вариант (8) ✅</h3>
+
+                <div class="question" data-q="7">
+                    <h4>7. Где нужна запятая?</h4>
+                    <div class="option" data-correct="false">Он сказал потому, что знал правду.</div>
+                    <div class="option" data-correct="true">Он сказал, потому что знал правду.</div>
+                    <div class="option" data-correct="false">Он, сказал потому что, знал правду.</div>
+                </div>
+
+                <div class="question" data-q="8">
+                    <h4>8. Выберите верно оформленное СПП:</h4>
+                    <div class="option" data-correct="false">Когда я пришёл он уже ушёл.</div>
+                    <div class="option" data-correct="true">Когда я пришёл, он уже ушёл.</div>
+                    <div class="option" data-correct="false">Когда, я пришёл, он уже ушёл.</div>
+                </div>
+
+                <div class="question" data-q="9">
+                    <h4>9. Это придаточное — какое?</h4>
+                    <div class="option" data-correct="true">Я знаю, что он придёт. (изъяснительное)</div>
+                    <div class="option" data-correct="false">Я пойду туда, где светло. (место)</div>
+                    <div class="option" data-correct="false">Когда закончится урок, пойдём домой. (времени)</div>
+                </div>
+
+                <div class="question" data-q="10">
+                    <h4>10. Составной союз — верно ли утверждение?</h4>
+                    <div class="option" data-correct="true">Союз целиком не разделяется запятой, если нет логического ударения.</div>
+                    <div class="option" data-correct="false">Часть "потому" всегда отделяется запятой.</div>
+                    <div class="option" data-correct="false">Составной союз всегда требует двух запятых.</div>
+                </div>
+
+                <div class="question" data-q="11">
+                    <h4>11. Как выделяется придаточная в середине главной?</h4>
+                    <div class="option" data-correct="true">Придаточная выделяется запятыми с двух сторон.</div>
+                    <div class="option" data-correct="false">Придаточная пишется без запятых.</div>
+                    <div class="option" data-correct="false">Только точка перед придаточной.</div>
+                </div>
+
+                <div class="question" data-q="12">
+                    <h4>12. Укажите правильное оформление:</h4>
+                    <div class="option" data-correct="false">Тот кто упомянут в книге человек известный.</div>
+                    <div class="option" data-correct="true">Тот, кто упомянут в книге, человек известный.</div>
+                    <div class="option" data-correct="false">Тот, кто упомянут в книге человек, известный.</div>
+                </div>
+
+                <div class="question" data-q="13">
+                    <h4>13. Где ставится запятая, если придаточная часть относится к середине главной?</h4>
+                    <div class="option" data-correct="true">Перед и после придаточной ставятся запятые.</div>
+                    <div class="option" data-correct="false">Только перед придаточной.</div>
+                    <div class="option" data-correct="false">Только после придаточной.</div>
+                </div>
+
+                <div class="question" data-q="14">
+                    <h4>14. Укажите правильное:</h4>
+                    <div class="option" data-correct="true">Однородные придаточные разделяются запятыми.</div>
+                    <div class="option" data-correct="false">Однородные придаточные разделяются точками.</div>
+                    <div class="option" data-correct="false">Однородные придаточные не разделяются.</div>
+                </div>
+
+                <button class="submit-btn" id="check-test2">Проверить (блок 2)</button>
+                <div id="feedback2" class="block-feedback"></div>
+            </div>
+
+            <!-- Блок 3: исправление текста (3 задания) -->
+            <div id="test3" class="test-part hidden">
+                <h3>Задание 3 — Исправь ошибки в тексте (3) ✍️</h3>
+
+                <div class="question">
+                    <p><strong>Текст 1:</strong> Когда наступила весна все птицы вернулись домой. Я знаю что, ты любишь природу и понимаешь как важно её беречь.</p>
+                    <textarea id="fix1" placeholder="Внеси исправленный вариант"></textarea>
+                </div>
+
+                <div class="question">
+                    <p><strong>Текст 2:</strong> Он сказал, что что-то случилось раньше чем мы думали.</p>
+                    <textarea id="fix2" placeholder="Внеси исправленный вариант"></textarea>
+                </div>
+
+                <div class="question">
+                    <p><strong>Текст 3:</strong> Тот кто пришёл первым, получил подарок который был главным призом.</p>
+                    <textarea id="fix3" placeholder="Внеси исправленный вариант"></textarea>
+                </div>
+
+                <button class="submit-btn" id="check-test3">Проверить (блок 3)</button>
+                <div id="feedback3" class="block-feedback"></div>
+                <button id="showResults" class="test-btn hidden">Показать результаты →</button>
+            </div>
+
+            <!-- Результаты -->
+            <div id="results" class="hidden">
+                <div class="results">
+                    <h2 style="color:#667eea;">Результаты теста</h2>
+                    <div class="score" id="finalScore">0/17</div>
+                    <p id="scoreText">—</p>
+                    <div class="recommendation">
+                        <h3>📋 Персональная рекомендация:</h3>
+                        <div id="recommendations"></div>
+                    </div>
+                    <button class="test-btn" id="restart">Пройти заново</button>
+                </div>
+            </div>
+
+        </div>
+    </div>
+
+    <!-- AOS и скрипт -->
+    
+    <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+    <script>
+      AOS.init({
+        delay: 400,
+        duration: 1000,
+      });
+    </script>
+    <script src="script2.js"></script>
+
+</body>
+</html>
